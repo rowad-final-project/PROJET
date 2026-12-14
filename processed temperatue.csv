@@ -1,0 +1,211 @@
+timestamp,sensor_id,temperature,humidity,temperature_Status,Tempreture_Advice,Humidity_Status,Humidity_Advice2,Tempreture_Alert,Humidity_Alert
+2026-11-17 14:40:13,SS01,38,58,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:40:18,SS01,35,76,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:40:23,SS01,35,34,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:40:28,SS01,29,72,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:40:33,SS01,28,53,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:40:38,SS01,37,34,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:40:43,SS01,29,44,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:40:48,SS01,27,88,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:40:53,SS01,38,86,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:40:58,SS01,36,36,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:41:03,SS01,27,80,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:08,SS01,40,34,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Abnormal,Normal
+2026-11-17 14:41:13,SS01,39,82,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:18,SS01,28,36,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:41:23,SS01,32,71,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:28,SS01,37,67,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 14:41:33,SS01,35,75,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:38,SS01,39,79,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:43,SS01,38,76,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:48,SS01,32,40,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:41:53,SS01,35,88,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:41:58,SS01,25,63,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 14:42:03,SS01,36,50,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:42:08,SS01,37,41,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:42:13,SS01,29,37,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:42:18,SS01,31,32,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:42:23,SS01,38,44,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:42:28,SS01,31,43,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:42:33,SS01,39,89,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 14:42:38,SS01,28,52,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:42:43,SS01,37,61,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 14:43:00,SS01,30,30,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 14:43:05,SS01,27,59,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 14:43:10,SS01,36,60,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:49:08,SS01,39,31,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:49:13,SS01,27,82,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:49:18,SS01,37,81,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:49:23,SS01,36,78,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:49:28,SS01,29,84,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:49:33,SS01,36,84,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:49:38,SS01,25,62,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:49:44,SS01,39,61,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:49:49,SS01,26,46,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:49:54,SS01,25,84,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:49:59,SS01,39,70,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:50:04,SS01,29,42,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:50:09,SS01,27,57,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:50:14,SS01,34,81,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:50:19,SS01,36,40,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:50:49,SS01,25,59,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:50:54,SS01,39,44,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:04,SS01,25,40,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:09,SS01,36,72,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:51:14,SS01,32,74,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:51:19,SS01,33,53,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:24,SS01,33,36,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:51:29,SS01,36,78,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:51:34,SS01,29,51,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:39,SS01,32,48,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:44,SS01,40,53,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-17 15:51:49,SS01,26,46,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:54,SS01,36,55,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:51:59,SS01,37,47,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:52:04,SS01,33,60,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:52:09,SS01,28,69,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:52:14,SS01,32,88,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:52:19,SS01,32,75,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:52:24,SS01,36,58,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:52:29,SS01,32,60,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:52:34,SS01,38,74,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:52:39,SS01,38,68,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:52:44,SS01,31,30,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:52:49,SS01,27,76,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:52:54,SS01,28,61,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:52:59,SS01,35,55,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:53:04,SS01,25,80,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:53:09,SS01,32,90,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:53:14,SS01,30,69,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:53:19,SS01,25,70,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:53:24,SS01,33,50,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:53:29,SS01,39,66,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:53:34,SS01,36,67,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:53:39,SS01,26,76,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:53:44,SS01,40,59,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-17 15:53:49,SS01,31,44,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:53:54,SS01,28,74,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:53:59,SS01,38,76,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:54:04,SS01,35,74,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:54:09,SS01,36,34,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:54:14,SS01,39,84,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:54:19,SS01,31,36,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:54:24,SS01,25,58,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:54:29,SS01,36,31,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:54:34,SS01,38,32,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:54:39,SS01,31,73,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:54:44,SS01,39,52,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:54:49,SS01,32,50,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:54:54,SS01,32,40,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:54:59,SS01,25,75,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:55:04,SS01,26,32,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:55:09,SS01,26,36,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:55:14,SS01,30,80,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:55:19,SS01,32,73,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:55:24,SS01,26,88,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:55:29,SS01,25,33,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:55:34,SS01,34,60,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:55:39,SS01,34,70,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:55:44,SS01,39,63,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:55:49,SS01,36,55,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:55:54,SS01,27,69,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:55:59,SS01,34,82,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:56:04,SS01,32,88,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:56:09,SS01,31,75,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:56:14,SS01,34,49,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:56:19,SS01,35,53,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:56:24,SS01,39,36,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:56:29,SS01,27,71,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:56:34,SS01,30,36,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:56:39,SS01,29,43,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:56:44,SS01,34,82,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:56:49,SS01,38,34,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:56:54,SS01,26,52,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:56:59,SS01,40,70,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-17 15:57:04,SS01,28,58,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:57:09,SS01,40,62,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Abnormal,Normal
+2026-11-17 15:57:14,SS01,29,85,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:57:19,SS01,32,41,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:57:24,SS01,33,61,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:57:29,SS01,38,63,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:57:34,SS01,33,49,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:57:39,SS01,39,77,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:57:44,SS01,31,39,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:57:49,SS01,29,35,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:57:54,SS01,32,71,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:57:59,SS01,31,72,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:58:04,SS01,29,74,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:58:09,SS01,39,32,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:58:34,SS01,26,42,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:58:39,SS01,38,39,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:58:44,SS01,40,53,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-17 15:58:49,SS01,36,70,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:58:54,SS01,39,49,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:58:59,SS01,37,90,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:59:04,SS01,30,67,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:59:09,SS01,38,51,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:59:14,SS01,37,33,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:59:19,SS01,32,44,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:59:24,SS01,34,69,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:59:29,SS01,28,84,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:59:34,SS01,29,58,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 15:59:39,SS01,39,64,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:59:44,SS01,32,31,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 15:59:49,SS01,34,62,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 15:59:54,SS01,33,86,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 15:59:59,SS01,34,33,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 16:00:04,SS01,27,49,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:00:09,SS01,28,43,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:00:14,SS01,28,38,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 16:00:19,SS01,37,49,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:00:24,SS01,40,86,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-17 16:00:29,SS01,31,66,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-17 16:00:34,SS01,36,82,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:00:39,SS01,30,51,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:00:44,SS01,33,44,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:00:49,SS01,25,90,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:00:54,SS01,26,32,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 16:00:59,SS01,27,79,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:01:04,SS01,26,46,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:01:09,SS01,38,32,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 16:01:14,SS01,40,72,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-17 16:01:19,SS01,28,90,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:01:24,SS01,34,40,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:01:29,SS01,37,71,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:01:34,SS01,27,38,Warm,Stay hydrated and avoid excessive physical activity.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-17 16:01:39,SS01,38,82,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:01:44,SS01,35,87,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-17 16:01:50,SS01,29,46,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-17 16:01:55,SS01,30,64,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-25 14:31:31,SS01,25,44,Warm,Stay hydrated and avoid excessive physical activity.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-25 14:31:36,SS01,50,22,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Abnormal,Abnormal
+2026-11-25 14:31:41,SS01,19,73,Cold,Wear a jacket to stay warm.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-25 14:31:46,SS01,34,77,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-25 14:31:51,SS01,12,95,Very Cold,Wear warm clothes and avoid prolonged exposure to cold.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-25 14:31:56,SS01,39,56,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-25 14:32:01,SS01,34,31,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-25 14:32:06,SS01,47,43,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-25 14:32:11,SS01,39,100,Hot,Drink plenty of water and avoid direct sunlight.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-25 14:32:16,SS01,16,15,Cold,Wear a jacket to stay warm.,Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Abnormal,Abnormal
+2026-11-25 14:32:21,SS01,35,53,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-25 14:32:26,SS01,37,38,Hot,Drink plenty of water and avoid direct sunlight.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Normal,Normal
+2026-11-25 14:32:31,SS01,19,77,Cold,Wear a jacket to stay warm.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-25 14:32:36,SS01,37,18,Hot,Drink plenty of water and avoid direct sunlight.,Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Normal,Abnormal
+2026-11-25 14:32:41,SS01,22,24,Normal,The weather is comfortable. Enjoy your day.,Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Normal,Abnormal
+2026-11-25 14:32:46,SS01,44,50,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-25 14:32:51,SS01,18,29,Cold,Wear a jacket to stay warm.,Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Abnormal,Abnormal
+2026-11-25 14:32:56,SS01,48,25,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Abnormal,Abnormal
+2026-11-25 14:33:01,SS01,15,51,Cold,Wear a jacket to stay warm.,Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-25 14:33:07,SS01,10,80,Very Cold,Wear warm clothes and avoid prolonged exposure to cold.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-25 14:33:12,SS01,35,64,Hot,Drink plenty of water and avoid direct sunlight.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-25 14:33:17,SS01,39,49,Hot,Drink plenty of water and avoid direct sunlight.,Normal,The humidity level is comfortable. Enjoy your day,Normal,Normal
+2026-11-25 14:33:22,SS01,48,42,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-25 14:33:27,SS01,44,33,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Abnormal,Normal
+2026-11-25 14:33:32,SS01,16,74,Cold,Wear a jacket to stay warm.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
+2026-11-25 14:33:37,SS01,25,65,Warm,Stay hydrated and avoid excessive physical activity.,Humid,The air is humid. Keep rooms ventilated and avoid heavy physical activity,Normal,Normal
+2026-11-25 14:33:42,SS01,14,47,Very Cold,Wear warm clothes and avoid prolonged exposure to cold.,Normal,The humidity level is comfortable. Enjoy your day,Abnormal,Normal
+2026-11-25 14:33:47,SS01,30,77,Warm,Stay hydrated and avoid excessive physical activity.,Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Normal,Abnormal
+2026-11-25 14:33:52,SS01,14,24,Very Cold,Wear warm clothes and avoid prolonged exposure to cold.,Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Abnormal,Abnormal
+2026-11-25 14:33:57,SS01,18,32,Cold,Wear a jacket to stay warm.,Dry,The air is a bit dry. Stay hydrated and moisturize your skin,Abnormal,Normal
+2026-11-25 14:34:02,SS01,42,23,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Dry,"The air is very dry. Drink plenty of water, use moisturizer, and consider using a humidifier",Abnormal,Abnormal
+2026-11-25 14:34:07,SS01,44,92,Very Hot,"Stay indoors if possible, drink plenty of water, and avoid direct sunlight.",Very Humid,"The air is very humid. Stay in a cool, ventilated place, drink water, and avoid strenuous activity.",Abnormal,Abnormal
